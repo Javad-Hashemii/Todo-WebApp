@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="TodoAgg\Dtos\" />
+    <Folder Include="TodoAgg\Services\" />
+    <Folder Include="UserAgg\Dtos\" />
+    <Folder Include="UserAgg\Services\" />
+  </ItemGroup>
+
+</Project>
